@@ -1,0 +1,23 @@
+# Dados da pesquisa e exportações locais
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.tab
+*.tab.gz
+*.csv.gz
+*.pkl
+*.pkl.gz
+*.parquet
+*.ows
+*.log
+/dados/
+/resultados/
+
+# Ambiente Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
